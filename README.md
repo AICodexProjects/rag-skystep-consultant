@@ -65,4 +65,4 @@
 
 ## Автор
 
-[@Valery3298] · [25.12.2026]
+Valery · Telegram: [@Valery3298](https://t.me/Valery3298) · 25.12.2026· 
