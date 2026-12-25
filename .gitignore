@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Модели и кэш
+.cache/
+*.safetensors
+*.bin
+
+# Окружение и секреты
+.env
+.venv/
+venv/
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Прочее
+*.log
